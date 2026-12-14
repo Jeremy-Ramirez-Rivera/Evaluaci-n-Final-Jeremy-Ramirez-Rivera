@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <title>Cafe Aroma Andino</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="nav-izquierda">
+            <a href="index.html" class="logo"><i class="fa-solid fa-mug-hot"></i> Aroma Andino</a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMovil" aria-controls="menuMovil" aria-expanded="false" aria-label="Menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuMovil">
+            <ul class="barra-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li class="especialidades">
+                    <a href="#">Especialidades <i class="fa-solid fa-angle-down"></i></a>
+                    <ul class="subbarra">
+                        <li><a href="#favoritos">Café de especialidad</a></li>
+                        <li><a href="#favoritos">Métodos filtrados</a></li>
+                        <li><a href="contactos.html">Reservas y pedidos</a></li>
+                    </ul>
+                </li>
+                <li><a href="contactos.html" class="activo">Contactos</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="carruselAroma" class="carousel slide hero-banner" data-bs-ride="carousel">
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="img/diplomado-brewing.png" class="d-block w-100 img-fluid" alt="Cafetería Aroma Andino">
+        </div>
+        <div class="carousel-item">
+            <img src="img/carousel.webp" class="d-block w-100 img-fluid" alt="Métodos filtrados">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carruselAroma" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carruselAroma" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+</header>
+
+    <main class="contenedor">
+        <section class="intro">
+            <h1>CAFÉ AROMA ANDINO</h1>
+            <p>Tostado artesanal de altura, aromas naturales y momentos compartidos en cada taza.</p>
+            <div class="intro-botones">
+                <a href="https://web.whatsapp.com/" class="btn btn-whatsapp">
+                    <i class="fa-brands fa-whatsapp"></i> Escríbenos
+                </a>
+                <a href="nosotros.html" class="btn btn-gris">Conoce nuestra historia</a>
+            </div>
+        </section>
+
+        <section class="destacados">
+            <article class="cuadro-tueste">
+                <div class="medalla">
+                    <i class="fa-solid fa-award"></i>
+                </div>
+                <h3>Tueste semanal</h3>
+                <p>Lotes pequeños para conservar frescura y dulzor natural.</p>
+            </article>
+
+            <article class="cuadro-promo">
+                <span class="etiqueta-promo">PROMOCIÓN DE TEMPORADA</span>
+                <h2>Combo Mañanero Andino</h2>
+                <p>Disfruta un espresso doble o café filtrado acompañado de pan artesanal recién horneado.</p>
+                <div class="promo-opciones">
+                    <button type="button" class="botones activo">Personal</button>
+                    <button type="button" class="botones">Dúo</button>
+                    <button type="button" class="botones">Familiar</button>
+                </div>
+            </article>
+        </section>
+
+        <section id="favoritos" class="favoritos">
+            <h2>FAVORITOS DE LA CASA</h2>
+            <div class="grid-productos">
+                <article class="cuadro-producto">
+                    <img src="img/espresso.jfif" alt="Espresso">
+                    <div class="cuadro-body">
+                        <h3>ESPRESSO CLÁSICO</h3>
+                        <p>Cuerpo balanceado con notas a cacao y caramelo.</p>
+                        <a href="#" class="botonesb boton-azul">Pedir ahora</a>
+                    </div>
+                </article>
+
+                <article class="cuadro-producto">
+                    <img src="img/capuchino.jpg" alt="Capuchino">
+                    <div class="cuadro-body">
+                        <h3>CAPUCHINO CREMOSO</h3>
+                        <p>Leche vaporizada con microespuma suave y canela.</p>
+                        <a href="#" class="botonesb boton-gris">Pedir ahora</a>
+                    </div>
+                </article>
+
+                <article class="cuadro-producto">
+                    <img src="img/filtrado.webp" alt="Filtrado">
+                    <div class="cuadro-body">
+                        <h3>FILTRADO DE ORIGEN</h3>
+                        <p>Extracción limpia con matices frutales y cítricos.</p>
+                        <a href="#" class="botonesb boton-celeste">Más información</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+<footer class="footer">
+        <div class="container footer-contenido">
+            <p class="copyright">
+                <i class="fa-solid fa-mug-hot"></i> Café Aroma Andino - Pasión por el buen café.
+            </p>
+            <div class="links-abajo">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="contactos.html">Contactos</a>
+                <a href="blog.html">Blog</a>
+                <a href="noticias.html">Noticias</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias | Café Aroma Andino</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="nav-izquierda">
+            <a href="index.html" class="logo"><i class="fa-solid fa-mug-hot"></i> Aroma Andino</a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMovil" aria-controls="menuMovil" aria-expanded="false" aria-label="Menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuMovil">
+            <ul class="barra-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html" class="activo">Nosotros</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="noticias.html" >Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-uppercase">Novedades y Anuncios del Sistema</h1>
+            <p class="text-muted">Mantente informado sobre talleres, estado de envíos y comunicados del local.</p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+
+            <div class="col-12 col-lg-7">
+                <h2 class="h4 fw-bold mb-3">Alertas Categorizadas (Tabs)</h2>
+
+                <ul class="nav nav-tabs mb-0" id="alertasTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active small fw-semibold" id="todas-tab" data-bs-toggle="tab" data-bs-target="#todas-pane" type="button" role="tab" aria-controls="todas-pane" aria-selected="true">
+                            <i class="fa-solid fa-list-ul me-1"></i> Todas (3)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link small fw-semibold text-success" id="exito-tab" data-bs-toggle="tab" data-bs-target="#exito-pane" type="button" role="tab" aria-controls="exito-pane" aria-selected="false">
+                            <i class="fa-solid fa-circle-check me-1"></i> Éxito (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link small fw-semibold text-danger" id="critico-tab" data-bs-toggle="tab" data-bs-target="#critico-pane" type="button" role="tab" aria-controls="critico-pane" aria-selected="false">
+                            <i class="fa-solid fa-triangle-exclamation me-1"></i> Crítico (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link small fw-semibold text-warning" id="aviso-tab" data-bs-toggle="tab" data-bs-target="#aviso-pane" type="button" role="tab" aria-controls="aviso-pane" aria-selected="false">
+                            <i class="fa-solid fa-gear me-1"></i> Aviso (1)
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="card border-top-0 rounded-top-0 shadow-sm">
+                    <div class="card-body p-4 tab-content" id="alertasTabContent">
+
+                        <div class="tab-pane fade show active" id="todas-pane" role="tabpanel" aria-labelledby="todas-tab" tabindex="0">
+                            <h3 class="h6 fw-bold mb-3">Registro Completo de Avisos</h3>
+
+                            <div class="alert alert-success small mb-3" role="alert">
+                                <strong>[Éxito]</strong> Nueva remesa de café de especialidad Cusco lista en tienda física y pedidos online.
+                            </div>
+
+                            <div class="alert alert-danger small mb-3" role="alert">
+                                <strong>[Crítico]</strong> Retraso temporal en la ruta de despachos a provincia por lluvias. Trabajamos en una solución.
+                            </div>
+
+                            <div class="alert alert-warning small mb-0" role="alert">
+                                <strong>[Aviso]</strong> La plataforma de reservas estará en mantenimiento este fin de semana.
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="exito-pane" role="tabpanel" aria-labelledby="exito-tab" tabindex="0">
+                            <h3 class="h6 fw-bold mb-3">Avisos de Éxito</h3>
+                            <div class="alert alert-success small mb-0" role="alert">
+                                <strong>[Éxito]</strong> Nueva remesa de café de especialidad Cusco lista en tienda física y pedidos online.
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="critico-pane" role="tabpanel" aria-labelledby="critico-tab" tabindex="0">
+                            <h3 class="h6 fw-bold mb-3">Avisos Críticos</h3>
+                            <div class="alert alert-danger small mb-0" role="alert">
+                                <strong>[Crítico]</strong> Retraso temporal en la ruta de despachos a provincia por lluvias. Trabajamos en una solución.
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" id="aviso-pane" role="tabpanel" aria-labelledby="aviso-tab" tabindex="0">
+                            <h3 class="h6 fw-bold mb-3">Avisos Generales</h3>
+                            <div class="alert alert-warning small mb-0" role="alert">
+                                <strong>[Aviso]</strong> La plataforma de reservas estará en mantenimiento este fin de semana.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-5">
+                <h2 class="h4 fw-bold mb-3">Novedades Frecuentes (Acordeón)</h2>
+
+                <div class="accordion shadow-sm" id="acordeonNovedades">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#novedad1" aria-expanded="true" aria-controls="novedad1">
+                                ¿Cuándo es el próximo taller de Barismo?
+                            </button>
+                        </h3>
+                        <div id="novedad1" class="accordion-collapse collapse show" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                El próximo evento presencial se llevará a cabo el <strong>18 de Diciembre</strong> en nuestro local principal. Revisa nuestro blog para detalles de inscripción.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#novedad2" aria-expanded="false" aria-controls="novedad2">
+                                ¿Cómo reporto un problema con mi pedido?
+                            </button>
+                        </h3>
+                        <div id="novedad2" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                Escríbenos desde la sección <a href="contactos.html">Contactos</a> indicando tu número de pedido y el detalle de lo ocurrido para ayudarte a la brevedad.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#novedad3" aria-expanded="false" aria-controls="novedad3">
+                                ¿Hay nuevas ofertas de fin de año?
+                            </button>
+                        </h3>
+                        <div id="novedad3" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                Sí, anunciaremos nuestros paquetes de temporada en <a href="tienda.html">Tienda</a> y en nuestras novedades de fin de año.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+<footer class="footer">
+        <div class="container footer-contenido">
+            <p class="copyright">
+                <i class="fa-solid fa-mug-hot"></i> Café Aroma Andino - Pasión por el buen café.
+            </p>
+            <div class="links-abajo">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="contactos.html">Contactos</a>
+                <a href="blog.html">Blog</a>
+                <a href="noticias.html">Noticias</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda | Café Aroma Andino</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="nav-izquierda">
+            <a href="index.html" class="logo"><i class="fa-solid fa-mug-hot"></i> Aroma Andino</a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMovil" aria-controls="menuMovil" aria-expanded="false" aria-label="Menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuMovil">
+            <ul class="barra-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html" class="activo">Nosotros</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="noticias.html" >Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+            <div class="text-center mb-4">
+                <h1 class="fw-bold text-uppercase">Nuestros Productos</h1>
+                <p class="text-muted mb-3">Explora nuestra selección de cafés de especialidad y accesorios de preparación.</p>
+                <a href="contactos.html" class="btn btn-outline-secondary btn-sm">
+                    <i class="fa-solid fa-truck-fast me-1"></i> Información de Envío
+                </a>
+            </div>
+        <ul class="nav nav-tabs mb-4">
+            <li class="nav-item">
+                <a class="nav-link active fw-semibold" href="#cafe-origen">
+                    <i class="fa-solid fa-seedling me-1"></i> Café en Grano
+                </a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="contactos.html">
+                    <i class="fa-solid fa-mug-saucer me-1"></i> Métodos y Accesorios
+                </a>
+            </li>
+        </ul>
+        <section id="cafe-origen" class="mb-5">
+            <h2 class="h4 fw-bold mb-4">Categoría Café de Origen</h2>
+
+            <div class="row g-4">
+                <!-- Producto 1 -->
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/cafecusco.jpg" class="card-img-top" alt="Café Cusco Quillabamba 250g" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h6 fw-bold text-center">Café Cusco Quillabamba 250g</h3>
+                            <p class="card-text small text-muted text-center flex-grow-1">
+                                Notas catadas a chocolate oscuro, frutos secos y acidez brillante.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <span class="fw-bold">S/ 32.00</span>
+                                <a href="contactos.html" class="btn btn-primary btn-sm">
+                                    <i class="fa-solid fa-circle-info me-1"></i> Ficha
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/cafecajamarca.jfif" class="card-img-top" alt="Café Cajamarca Jaén 250g" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h6 fw-bold text-center">Café Cajamarca Jaén 250g</h3>
+                            <p class="card-text small text-muted text-center flex-grow-1">
+                                Aroma floral intenso, notas dulces a miel de panela y mandarina.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <span class="fw-bold">S/ 35.00</span>
+                                <a href="contactos.html" class="btn btn-primary btn-sm">
+                                    <i class="fa-solid fa-circle-info me-1"></i> Ficha
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="img/cafevilla.jfif" class="card-img-top" alt="Café Villa Rica Reserva 250g" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <h3 class="h6 fw-bold text-center">Café Villa Rica Reserva 250g</h3>
+                            <p class="card-text small text-muted text-center flex-grow-1">
+                                Cuerpo denso, balance perfecto con matices a vainilla y frutos rojos.
+                            </p>
+                            <div class="d-flex justify-content-between align-items-center pt-3 border-top">
+                                <span class="fw-bold">S/ 38.00</span>
+                                <a href="contactos.html" class="btn btn-primary btn-sm">
+                                    <i class="fa-solid fa-circle-info me-1"></i> Ficha
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+<footer class="footer">
+        <div class="container footer-contenido">
+            <p class="copyright">
+                <i class="fa-solid fa-mug-hot"></i> Café Aroma Andino - Pasión por el buen café.
+            </p>
+            <div class="links-abajo">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="contactos.html">Contactos</a>
+                <a href="blog.html">Blog</a>
+                <a href="noticias.html">Noticias</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

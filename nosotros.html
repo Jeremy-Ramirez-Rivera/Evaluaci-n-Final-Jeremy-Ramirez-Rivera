@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Café Aroma Andino</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="nav-izquierda">
+            <a href="index.html" class="logo"><i class="fa-solid fa-mug-hot"></i> Aroma Andino</a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMovil" aria-controls="menuMovil" aria-expanded="false" aria-label="Menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuMovil">
+            <ul class="barra-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html" class="activo">Nosotros</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="noticias.html" >Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container contenedor nosotros-pagina">
+        <section class="text-center mb-4">
+            <h1 class="fw-bold text-uppercase nosotros-titulo">SOBRE NOSOTROS</h1>
+            <p class="lead nosotros-subtitulo">Conectamos productores locales de café con una experiencia cálida en nuestra cafetería.</p>
+        </section>
+
+        <section class="row g-0 historia-card mb-5 align-items-center">
+            <div class="col-12 col-md-6">
+                <img  src="img/historia.webp" class="img-fluid historia-img" alt="Nuestra historia en Café Aroma Andino">
+            </div>
+            <div class="col-12 col-md-6 historia-body">
+                <h2 class="fw-bold">Nuestra Historia</h2>
+                <p>Nacimos con el propósito de valorar el trabajo de las familias caficultoras y servir cada taza respetando el origen del grano.</p>
+                <p class="cita-historia">"Un buen café no solo despierta los sentidos, también reúne a las personas."</p>
+                <a href="https://maps.app.goo.gl/FV8Jz1HugxBrky8p8" class="btn btn-primary btn-sm boton-visitanos">
+                    <i class="fa-solid fa-location-dot"></i> Visítanos
+                </a>
+            </div>
+        </section>
+
+        <section class="mb-5">
+            <h2 class="fw-bold text-uppercase text-center seccion-subtitulo">NUESTROS PILARES</h2>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <article class="tarjeta-nosotros h-100 text-center">
+                        <div class="icono-pilar verde"><i class="fa-solid fa-circle-check"></i></div>
+                        <h3>Calidad Constante</h3>
+                        <p>Control cuidadoso en el tueste, molienda y preparación.</p>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="tarjeta-nosotros h-100 text-center">
+                        <div class="icono-pilar azul"><i class="fa-solid fa-user-group"></i></div>
+                        <h3>Comercio Justo</h3>
+                        <p>Relaciones directas y transparentes con agricultores.</p>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="tarjeta-nosotros h-100 text-center">
+                        <div class="icono-pilar rojo"><i class="fa-solid fa-heart"></i></div>
+                        <h3>Atención Cercana</h3>
+                        <p>Un espacio tranquilo para trabajar, conversar o descansar.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-3">
+            <h2 class="fw-bold text-uppercase text-center seccion-subtitulo">NUESTRO EQUIPO</h2>
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+                <div class="col">
+                    <article class="tarjeta-nosotros h-100 text-center">
+                        <img src="img/gato.jpg" class="img-fluid foto-equipo" alt="Sofía Mendoza">
+                        <h3>Gato Abdul</h3>
+                        <p>Especialista en barismo y métodos de extracción</p>
+                    </article>
+                </div>
+                <div class="col">
+                    <article class="tarjeta-nosotros h-100 text-center">
+                        <img src="img/perro.webp" class="img-fluid foto-equipo" alt="Diego Quispe">
+                        <h3>Perro Blepo</h3>
+                        <p>Tostador y catador de cafés de origen</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+<footer class="footer">
+        <div class="container footer-contenido">
+            <p class="copyright">
+                <i class="fa-solid fa-mug-hot"></i> Café Aroma Andino - Pasión por el buen café.
+            </p>
+            <div class="links-abajo">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="contactos.html">Contactos</a>
+                <a href="blog.html">Blog</a>
+                <a href="noticias.html">Noticias</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
