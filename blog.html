@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | Café Aroma Andino</title>
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="nav-izquierda">
+            <a href="index.html" class="logo"><i class="fa-solid fa-mug-hot"></i> Aroma Andino</a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMovil" aria-controls="menuMovil" aria-expanded="false" aria-label="Menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuMovil">
+            <ul class="barra-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html" class="activo">Nosotros</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="noticias.html" >Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-uppercase">Nuestro Blog Cafetero</h1>
+            <p class="text-muted">Artículos, guías de preparación y tendencias sobre la cultura del café peruano.</p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+            <div class="col-12 col-lg-8">
+                <h2 class="h4 fw-bold mb-4">Últimas Entradas</h2>
+                <article class="card mb-4 shadow-sm overflow-hidden">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-12 col-md-5 h-100">
+                            <img src="img/cafeservido.webp" class="img-fluid w-100 h-100" alt="Extracción en V60" style="min-height: 220px; object-fit: cover;">
+                        </div>
+                        <div class="col-12 col-md-7">
+                            <div class="card-body p-4">
+                                <h3 class="h5 fw-bold">Cómo Dominar la Extracción en V60</h3>
+                                <p class="card-text small text-muted">
+                                    Una guía detallada sobre la proporción de agua, molienda ideal y temperatura adecuada para resaltar las notas cítricas.
+                                </p>
+                                <p class="small text-muted mb-3">
+                                    <i class="fa-regular fa-calendar me-1"></i> Publicado el 15 de Octubre, 2026
+                                </p>
+                                <a href="" class="btn btn-primary btn-sm">Leer Artículo Completo</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+                <article class="card mb-4 shadow-sm overflow-hidden">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-12 col-md-5 h-100">
+                            <img src="img/granoscafe.jfif" class="img-fluid w-100 h-100" alt="Niveles de tueste de café" style="min-height: 220px; object-fit: cover;">
+                        </div>
+                        <div class="col-12 col-md-7">
+                            <div class="card-body p-4">
+                                <h3 class="h5 fw-bold">Tueste Claro, Medio u Oscuro: ¿Cuál Elegir?</h3>
+                                <p class="card-text small text-muted">
+                                    Aprende a diferenciar el perfil organoléptico de cada nivel de tueste y cómo afecta el sabor final en taza.
+                                </p>
+                                <p class="small text-muted mb-3">
+                                    <i class="fa-regular fa-calendar me-1"></i> Publicado el 1 de Noviembre, 2026
+                                </p>
+                                <a href="" class="btn btn-outline-secondary btn-sm">Leer Artículo Completo</a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <aside class="col-12 col-lg-4">
+                <div class="card shadow-sm mb-4">
+                    <div class="card-body p-4">
+                        <h2 class="h6 fw-bold mb-3">Temas Frecuentes</h2>
+                        <div class="d-grid gap-2">
+                            <a href="" class="btn btn-outline-secondary btn-sm text-start">
+                                <i class="fa-solid fa-filter me-2 text-muted"></i> Métodos Filtrados (14 artículos)
+                            </a>
+                            <a href="" class="btn btn-outline-secondary btn-sm text-start">
+                                <i class="fa-solid fa-mountain-sun me-2 text-muted"></i> Orígenes del Perú (8 artículos)
+                            </a>
+                            <a href="" class="btn btn-outline-secondary btn-sm text-start">
+                                <i class="fa-solid fa-mug-saucer me-2 text-muted"></i> Barismo en Casa (21 artículos)
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sobre Nuestra Pasión -->
+                <div class="card shadow-sm">
+                    <div class="card-body p-4">
+                        <h2 class="h6 fw-bold mb-2">
+                            <i class="fa-solid fa-heart-pulse text-primary me-1"></i> Sobre Nuestra Pasión
+                        </h2>
+                        <p class="card-text small text-muted mb-0">
+                            Somos un equipo de baristas y catadores dedicados a difundir la riqueza del café de altura y el trabajo de los caficultores peruanos.
+                        </p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+<footer class="footer">
+        <div class="container footer-contenido">
+            <p class="copyright">
+                <i class="fa-solid fa-mug-hot"></i> Café Aroma Andino - Pasión por el buen café.
+            </p>
+            <div class="links-abajo">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="contactos.html">Contactos</a>
+                <a href="blog.html">Blog</a>
+                <a href="noticias.html">Noticias</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

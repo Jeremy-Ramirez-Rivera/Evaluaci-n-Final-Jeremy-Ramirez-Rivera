@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="bootstrap-5.3.9-dist/css/bootstrap.min.css">
+    <title>Contactos - Café Aroma Andino</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg">
+        <div class="nav-izquierda">
+            <a href="index.html" class="logo"><i class="fa-solid fa-mug-hot"></i> Aroma Andino</a>
+        </div>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMovil" aria-controls="menuMovil" aria-expanded="false" aria-label="Menú">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuMovil">
+            <ul class="barra-principal">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="nosotros.html" class="activo">Nosotros</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+                <li><a href="tienda.html">Tienda</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="noticias.html" >Noticias</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container contenedor contacto-pagina">
+        <section class="text-center mb-4">
+            <h1 class="fw-bold text-uppercase contacto-titulo">CONTÁCTANOS</h1>
+            <p class="lead contacto-subtitulo">¿Tienes consultas, pedidos especiales o deseas reservar una mesa? Escríbenos aquí.</p>
+        </section>
+
+        <section class="row g-4 align-items-stretch">
+            <div class="col-12 col-lg-7">
+                <div class="tarjeta-contacto h-100">
+                    <h2 class="fw-bold contacto-subencabezado">Envíanos un mensaje</h2>
+                    <form action="contactos.html" method="get">
+                        <div class="row g-3 mb-3">
+                            <div class="col-12 col-md-6">
+                                <label for="nombreCompleto" class="form-label">Nombre completo</label>
+                                <input type="text" class="form-control" id="nombreCompleto" placeholder="Ej. Ana Torres" required>
+                            </div>
+                            <div class="col-12 col-md-6">
+                                <label for="correoElectronico" class="form-label">Correo electrónico</label>
+                                <input type="email" class="form-control" id="correoElectronico" placeholder="nombre@dominio.com" required>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="motivoConsulta" class="form-label">Motivo de consulta</label>
+                            <select class="form-select" id="motivoConsulta" required>
+                                <option value="" selected disabled>Seleccione una opción...</option>
+                                <option value="reserva">Reserva de mesa</option>
+                                <option value="pedido">Pedidos y café de especialidad</option>
+                                <option value="evento">Eventos o consultas generales</option>
+                            </select>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensajeContacto" class="form-label">Mensaje</label>
+                            <textarea class="form-control" id="mensajeContacto" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                        </div>
+
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="checkbox" id="aceptoTerminos" required>
+                            <label class="form-check-label" for="aceptoTerminos">
+                                Acepto los términos y condiciones
+                            </label>
+                        </div>
+
+                        <div class="d-flex flex-wrap gap-2">
+                            <button type="submit" class="btn btn-success boton-enviar">
+                                <i class="fa-solid fa-paper-plane"></i> Enviar consulta
+                            </button>
+                            <button type="reset" class="btn btn-outline-secondary boton-limpiar">
+                                Limpiar
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-12 col-lg-5">
+                <div class="tarjeta-contacto h-100">
+                    <h2 class="fw-bold contacto-subencabezado">Información de la Cafetería</h2>
+                    <p class="info-intro">Estamos listos para atenderte en nuestro local o resolver tus pedidos.</p>
+                <ul class="lista-info">
+                    <li>
+                        <i class="fa-solid fa-location-dot icono-info"></i>
+                        <span><strong>Dirección:</strong> Av. Las Flores 425, Lima</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone icono-info"></i>
+                        <span><strong>Teléfono:</strong> (01) 458-9210</span>
+                    </li>
+                </ul>
+
+                <h3 class="h6 fw-bold mt-3 mb-2">Horarios de Atención</h3>
+                <div class="table-responsive">
+                    <table class="table table-sm table-hover align-middle mb-3">
+                        <thead class="table-dark">
+                            <tr>
+                                <th scope="col">Día</th>
+                                <th scope="col">Horario</th>
+                                <th scope="col">Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Lun - Vie</td>
+                                <td>07:30 - 21:00</td>
+                                <td class="text-success fw-semibold">Abierto</td>
+                            </tr>
+                            <tr>
+                                <td>Sábado</td>
+                                <td>08:00 - 21:00</td>
+                                <td class="text-success fw-semibold">Abierto</td>
+                            </tr>
+                            <tr>
+                                <td>Domingo</td>
+                                <td>08:30 - 19:00</td>
+                                <td class="text-primary fw-semibold">Horario especial</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="mt-3">
+                    <img src="img/diplomado-brewing.png" class="img-fluid foto-cafeteria" alt="Atención en Café Aroma Andino">
+                </div>
+                
+            </div>
+        </section>
+    </main>
+<footer class="footer">
+        <div class="container footer-contenido">
+            <p class="copyright">
+                <i class="fa-solid fa-mug-hot"></i> Café Aroma Andino - Pasión por el buen café.
+            </p>
+            <div class="links-abajo">
+                <a href="index.html">Inicio</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="contactos.html">Contactos</a>
+                <a href="blog.html">Blog</a>
+                <a href="noticias.html">Noticias</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="bootstrap-5.3.9-dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
